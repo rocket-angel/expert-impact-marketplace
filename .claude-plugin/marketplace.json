@@ -1,0 +1,12 @@
+{
+  "name": "the-expert-impact",
+  "owner": { "name": "Monika Mileva, The Expert Impact" },
+  "description": "Skills for Claude from The Expert Impact",
+  "plugins": [
+    {
+      "name": "shorts-maker",
+      "description": "Makes vertical Shorts from your own recording",
+      "source": { "source": "url", "url": "https://github.com/rocket-angel/shorts-video-maker.git" }
+    }
+  ]
+}

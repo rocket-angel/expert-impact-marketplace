@@ -8,6 +8,12 @@ In the Claude desktop app: **Plugins**, **Add marketplace**, **Add from a reposi
 `https://github.com/rocket-angel/expert-impact-marketplace`, then **Sync**. Then press **Add to this computer** on the skill
 you want.
 
+**Or ask your AI agent.** Paste this (not tried yet):
+
+```
+Set up https://github.com/rocket-angel/expert-impact-marketplace for me and tell me what it will change before you do it.
+```
+
 ## What is in it
 
 | Skill | What it does | Where it lives |
